@@ -332,7 +332,7 @@ class BaseRDPTransport(transports.Transport):
             'If not empty, extra parameter to include for Linux Client (for example /usb:id,dev:054c:0268, or aything compatible with your xfreerdp client)'
         ),
         tab='Linux Client',
-        length=256,
+        length=1024,
         old_field_name='customParameters',
     )
 
@@ -361,7 +361,7 @@ class BaseRDPTransport(transports.Transport):
             'If not empty, extra parameter to include for Mac OS X Freerdp Client (for example /usb:id,dev:054c:0268, or aything compatible with your xfreerdp client)'
         ),
         tab='Mac OS X',
-        length=256,
+        length=1024,
         old_field_name='customParametersMAC',
     )
 
